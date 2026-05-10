@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="theme-color" content="#2C5F8A">
+  <title>ACCA 财务英语背单词</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <!-- Overlay -->
+    <div id="overlay"></div>
+
+    <!-- Sidebar -->
+    <aside id="sidebar">
+      <div class="sidebar-header">
+        <h2>ACCA 词汇</h2>
+        <button id="sidebar-close">&times;</button>
+      </div>
+      <div class="mode-selector" id="mode-selector"></div>
+      <div class="subject-tabs" id="subject-tabs"></div>
+      <div class="chapter-list" id="chapter-list"></div>
+      <div class="stats-panel" id="stats-panel"></div>
+    </aside>
+
+    <!-- Main -->
+    <main id="main">
+      <header id="topbar">
+        <button id="menu-btn">&#9776;</button>
+        <span id="current-info">F1</span>
+        <div class="mode-tabs" id="mode-tabs"></div>
+      </header>
+      <div id="card-area"></div>
+      <div id="action-bar"></div>
+    </main>
+
+    <!-- Bottom Nav -->
+    <nav id="bottom-nav"></nav>
+  </div>
+
+  <script src="app.js"></script>
+  <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('sw.js');
+    }
+  </script>
+</body>
+</html>
